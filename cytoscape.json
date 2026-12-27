@@ -1,0 +1,906 @@
+{
+  "elements" : {
+    "nodes" : [ {
+      "data" : {
+        "id" : "testprojectisourprojectname",
+        "label" : "testprojectisourprojectname",
+        "type" : "project"
+      }
+    }, {
+      "data" : {
+        "id" : "testprojectisourprojectname.testproject.inner",
+        "label" : "testproject.inner",
+        "type" : "package"
+      }
+    }, {
+      "data" : {
+        "id" : "testprojectisourprojectname.testproject.inner.InnerExample",
+        "label" : "InnerExample",
+        "type" : "class",
+        "properties" : "CLASS"
+      }
+    }, {
+      "data" : {
+        "id" : "testprojectisourprojectname.testproject.inner.InnerExample#value",
+        "label" : "value",
+        "type" : "field",
+        "properties" : "private"
+      }
+    }, {
+      "data" : {
+        "id" : "testprojectisourprojectname.testproject.inner.InnerExample.Nested",
+        "label" : "Nested",
+        "type" : "class",
+        "properties" : "CLASS"
+      }
+    }, {
+      "data" : {
+        "id" : "testprojectisourprojectname.testproject.inner.InnerExample.Nested#hello()",
+        "label" : "hello",
+        "type" : "method",
+        "properties" : "public"
+      }
+    }, {
+      "data" : {
+        "id" : "testprojectisourprojectname.testproject",
+        "label" : "testproject",
+        "type" : "package"
+      }
+    }, {
+      "data" : {
+        "id" : "testprojectisourprojectname.testproject.Admin",
+        "label" : "Admin",
+        "type" : "class",
+        "properties" : "CLASS"
+      }
+    }, {
+      "data" : {
+        "id" : "testprojectisourprojectname.testproject.Animal",
+        "label" : "Animal",
+        "type" : "class",
+        "properties" : "CLASS"
+      }
+    }, {
+      "data" : {
+        "id" : "testprojectisourprojectname.testproject.Animal#name",
+        "label" : "name",
+        "type" : "field",
+        "properties" : "protected"
+      }
+    }, {
+      "data" : {
+        "id" : "testprojectisourprojectname.testproject.Animal#speak()",
+        "label" : "speak",
+        "type" : "method",
+        "properties" : "public,abstract"
+      }
+    }, {
+      "data" : {
+        "id" : "testprojectisourprojectname.testproject.Color",
+        "label" : "Color",
+        "type" : "class",
+        "properties" : "ENUM"
+      }
+    }, {
+      "data" : {
+        "id" : "testprojectisourprojectname.testproject.Dog",
+        "label" : "Dog",
+        "type" : "class",
+        "properties" : "CLASS"
+      }
+    }, {
+      "data" : {
+        "id" : "testprojectisourprojectname.testproject.Dog#speak()",
+        "label" : "speak",
+        "type" : "method",
+        "properties" : "public"
+      }
+    }, {
+      "data" : {
+        "id" : "testprojectisourprojectname.testproject.Dog#print()",
+        "label" : "print",
+        "type" : "method",
+        "properties" : "public"
+      }
+    }, {
+      "data" : {
+        "id" : "testprojectisourprojectname.testproject.Logger",
+        "label" : "Logger",
+        "type" : "class",
+        "properties" : "CLASS"
+      }
+    }, {
+      "data" : {
+        "id" : "testprojectisourprojectname.testproject.Logger#log(String)",
+        "label" : "log",
+        "type" : "method",
+        "properties" : "public,static"
+      }
+    }, {
+      "data" : {
+        "id" : "testprojectisourprojectname.testproject.Logger#log(String):message",
+        "label" : "message",
+        "type" : "parameter"
+      }
+    }, {
+      "data" : {
+        "id" : "testprojectisourprojectname.testproject.Main",
+        "label" : "Main",
+        "type" : "class",
+        "properties" : "CLASS"
+      }
+    }, {
+      "data" : {
+        "id" : "testprojectisourprojectname.testproject.Main#main(String[])",
+        "label" : "main",
+        "type" : "method",
+        "properties" : "public,static"
+      }
+    }, {
+      "data" : {
+        "id" : "testprojectisourprojectname.testproject.Main#main(String[]):args",
+        "label" : "args",
+        "type" : "parameter"
+      }
+    }, {
+      "data" : {
+        "id" : "testprojectisourprojectname.testproject.Main#main(String[])$service",
+        "label" : "service",
+        "type" : "field"
+      }
+    }, {
+      "data" : {
+        "id" : "testprojectisourprojectname.testproject.Printable",
+        "label" : "Printable",
+        "type" : "class",
+        "properties" : "INTERFACE"
+      }
+    }, {
+      "data" : {
+        "id" : "testprojectisourprojectname.testproject.Printable#print()",
+        "label" : "print",
+        "type" : "method"
+      }
+    }, {
+      "data" : {
+        "id" : "testprojectisourprojectname.testproject.Repository",
+        "label" : "Repository",
+        "type" : "class",
+        "properties" : "INTERFACE"
+      }
+    }, {
+      "data" : {
+        "id" : "testprojectisourprojectname.testproject.Repository#save(User)",
+        "label" : "save",
+        "type" : "method"
+      }
+    }, {
+      "data" : {
+        "id" : "testprojectisourprojectname.testproject.Repository#save(User):user",
+        "label" : "user",
+        "type" : "parameter"
+      }
+    }, {
+      "data" : {
+        "id" : "testprojectisourprojectname.testproject.Service",
+        "label" : "Service",
+        "type" : "class",
+        "properties" : "CLASS"
+      }
+    }, {
+      "data" : {
+        "id" : "testprojectisourprojectname.testproject.Service#repository",
+        "label" : "repository",
+        "type" : "field",
+        "properties" : "protected"
+      }
+    }, {
+      "data" : {
+        "id" : "testprojectisourprojectname.testproject.User",
+        "label" : "User",
+        "type" : "class",
+        "properties" : "CLASS"
+      }
+    }, {
+      "data" : {
+        "id" : "testprojectisourprojectname.testproject.User#name",
+        "label" : "name",
+        "type" : "field",
+        "properties" : "private"
+      }
+    }, {
+      "data" : {
+        "id" : "testprojectisourprojectname.testproject.User#age",
+        "label" : "age",
+        "type" : "field",
+        "properties" : "private"
+      }
+    }, {
+      "data" : {
+        "id" : "testprojectisourprojectname.testproject.User#getName()",
+        "label" : "getName",
+        "type" : "method",
+        "properties" : "public"
+      }
+    }, {
+      "data" : {
+        "id" : "testprojectisourprojectname.testproject.UserRepository",
+        "label" : "UserRepository",
+        "type" : "class",
+        "properties" : "CLASS"
+      }
+    }, {
+      "data" : {
+        "id" : "testprojectisourprojectname.testproject.UserRepository#save(User)",
+        "label" : "save",
+        "type" : "method",
+        "properties" : "public"
+      }
+    }, {
+      "data" : {
+        "id" : "testprojectisourprojectname.testproject.UserRepository#save(User):user",
+        "label" : "user",
+        "type" : "parameter"
+      }
+    }, {
+      "data" : {
+        "id" : "testprojectisourprojectname.testproject.UserService",
+        "label" : "UserService",
+        "type" : "class",
+        "properties" : "CLASS"
+      }
+    }, {
+      "data" : {
+        "id" : "testprojectisourprojectname.testproject.UserService#userRepository",
+        "label" : "userRepository",
+        "type" : "field",
+        "properties" : "private"
+      }
+    }, {
+      "data" : {
+        "id" : "testprojectisourprojectname.testproject.UserService#users",
+        "label" : "users",
+        "type" : "field",
+        "properties" : "private"
+      }
+    }, {
+      "data" : {
+        "id" : "testprojectisourprojectname.testproject.UserService#register(String,int)",
+        "label" : "register",
+        "type" : "method",
+        "properties" : "public"
+      }
+    }, {
+      "data" : {
+        "id" : "testprojectisourprojectname.testproject.UserService#register(String,int):name",
+        "label" : "name",
+        "type" : "parameter"
+      }
+    }, {
+      "data" : {
+        "id" : "testprojectisourprojectname.testproject.UserService#register(String,int):age",
+        "label" : "age",
+        "type" : "parameter"
+      }
+    }, {
+      "data" : {
+        "id" : "testprojectisourprojectname.testproject.UserService#register(String,int)$user",
+        "label" : "user",
+        "type" : "field"
+      }
+    }, {
+      "data" : {
+        "id" : "testprojectisourprojectname.testproject.UserService#login(String)",
+        "label" : "login",
+        "type" : "method",
+        "properties" : "public"
+      }
+    }, {
+      "data" : {
+        "id" : "testprojectisourprojectname.testproject.UserService#login(String):username",
+        "label" : "username",
+        "type" : "parameter"
+      }
+    }, {
+      "data" : {
+        "id" : "testprojectisourprojectname.testproject.UserService#login(String)$user",
+        "label" : "user",
+        "type" : "field"
+      }
+    }, {
+      "data" : {
+        "id" : "testprojectisourprojectname.testproject.UserService#validate(String)",
+        "label" : "validate",
+        "type" : "method",
+        "properties" : "private"
+      }
+    }, {
+      "data" : {
+        "id" : "testprojectisourprojectname.testproject.UserService#validate(String):username",
+        "label" : "username",
+        "type" : "parameter"
+      }
+    }, {
+      "data" : {
+        "id" : "testprojectisourprojectname.testproject.UserService#validate(String)$user",
+        "label" : "user",
+        "type" : "field"
+      }
+    }, {
+      "data" : {
+        "id" : "System.out.println()",
+        "label" : "System.out.println()",
+        "type" : "external"
+      }
+    }, {
+      "data" : {
+        "id" : "UserService#register()",
+        "label" : "UserService#register()",
+        "type" : "external"
+      }
+    }, {
+      "data" : {
+        "id" : "UserService#login()",
+        "label" : "UserService#login()",
+        "type" : "external"
+      }
+    }, {
+      "data" : {
+        "id" : "List<User>#add()",
+        "label" : "List<User>#add()",
+        "type" : "external"
+      }
+    }, {
+      "data" : {
+        "id" : "UserRepository#save()",
+        "label" : "UserRepository#save()",
+        "type" : "external"
+      }
+    } ],
+    "edges" : [ {
+      "data" : {
+        "id" : "e0",
+        "source" : "testprojectisourprojectname.testproject.inner.InnerExample",
+        "target" : "testprojectisourprojectname.testproject.inner.InnerExample#value",
+        "label" : "has_field",
+        "type" : "has_field"
+      }
+    }, {
+      "data" : {
+        "id" : "e1",
+        "source" : "testprojectisourprojectname.testproject.inner",
+        "target" : "testprojectisourprojectname.testproject.inner.InnerExample",
+        "label" : "contains_class",
+        "type" : "contains_class"
+      }
+    }, {
+      "data" : {
+        "id" : "e2",
+        "source" : "testprojectisourprojectname.testproject.inner.InnerExample.Nested",
+        "target" : "testprojectisourprojectname.testproject.inner.InnerExample.Nested#hello()",
+        "label" : "contains_method",
+        "type" : "contains_method"
+      }
+    }, {
+      "data" : {
+        "id" : "e3",
+        "source" : "testprojectisourprojectname.testproject.inner",
+        "target" : "testprojectisourprojectname.testproject.inner.InnerExample.Nested",
+        "label" : "contains_class",
+        "type" : "contains_class"
+      }
+    }, {
+      "data" : {
+        "id" : "e4",
+        "source" : "testprojectisourprojectname",
+        "target" : "testprojectisourprojectname.testproject.inner",
+        "label" : "contains_package",
+        "type" : "contains_package"
+      }
+    }, {
+      "data" : {
+        "id" : "e5",
+        "source" : "testprojectisourprojectname.testproject",
+        "target" : "testprojectisourprojectname.testproject.Admin",
+        "label" : "contains_class",
+        "type" : "contains_class"
+      }
+    }, {
+      "data" : {
+        "id" : "e6",
+        "source" : "testprojectisourprojectname.testproject.Animal",
+        "target" : "testprojectisourprojectname.testproject.Animal#name",
+        "label" : "has_field",
+        "type" : "has_field"
+      }
+    }, {
+      "data" : {
+        "id" : "e7",
+        "source" : "testprojectisourprojectname.testproject.Animal",
+        "target" : "testprojectisourprojectname.testproject.Animal#speak()",
+        "label" : "contains_method",
+        "type" : "contains_method"
+      }
+    }, {
+      "data" : {
+        "id" : "e8",
+        "source" : "testprojectisourprojectname.testproject",
+        "target" : "testprojectisourprojectname.testproject.Animal",
+        "label" : "contains_class",
+        "type" : "contains_class"
+      }
+    }, {
+      "data" : {
+        "id" : "e9",
+        "source" : "testprojectisourprojectname.testproject",
+        "target" : "testprojectisourprojectname.testproject.Color",
+        "label" : "contains_class",
+        "type" : "contains_class"
+      }
+    }, {
+      "data" : {
+        "id" : "e10",
+        "source" : "testprojectisourprojectname.testproject.Dog",
+        "target" : "testprojectisourprojectname.testproject.Dog#speak()",
+        "label" : "contains_method",
+        "type" : "contains_method"
+      }
+    }, {
+      "data" : {
+        "id" : "e11",
+        "source" : "testprojectisourprojectname.testproject.Dog",
+        "target" : "testprojectisourprojectname.testproject.Dog#print()",
+        "label" : "contains_method",
+        "type" : "contains_method"
+      }
+    }, {
+      "data" : {
+        "id" : "e12",
+        "source" : "testprojectisourprojectname.testproject",
+        "target" : "testprojectisourprojectname.testproject.Dog",
+        "label" : "contains_class",
+        "type" : "contains_class"
+      }
+    }, {
+      "data" : {
+        "id" : "e13",
+        "source" : "testprojectisourprojectname.testproject.Logger#log(String)",
+        "target" : "testprojectisourprojectname.testproject.Logger#log(String):message",
+        "label" : "has_parameter",
+        "type" : "has_parameter"
+      }
+    }, {
+      "data" : {
+        "id" : "e14",
+        "source" : "testprojectisourprojectname.testproject.Logger",
+        "target" : "testprojectisourprojectname.testproject.Logger#log(String)",
+        "label" : "contains_method",
+        "type" : "contains_method"
+      }
+    }, {
+      "data" : {
+        "id" : "e15",
+        "source" : "testprojectisourprojectname.testproject",
+        "target" : "testprojectisourprojectname.testproject.Logger",
+        "label" : "contains_class",
+        "type" : "contains_class"
+      }
+    }, {
+      "data" : {
+        "id" : "e16",
+        "source" : "testprojectisourprojectname.testproject.Main#main(String[])",
+        "target" : "testprojectisourprojectname.testproject.Main#main(String[]):args",
+        "label" : "has_parameter",
+        "type" : "has_parameter"
+      }
+    }, {
+      "data" : {
+        "id" : "e17",
+        "source" : "testprojectisourprojectname.testproject.Main#main(String[])",
+        "target" : "testprojectisourprojectname.testproject.Main#main(String[])$service",
+        "label" : "has_field",
+        "type" : "has_field"
+      }
+    }, {
+      "data" : {
+        "id" : "e18",
+        "source" : "testprojectisourprojectname.testproject.Main",
+        "target" : "testprojectisourprojectname.testproject.Main#main(String[])",
+        "label" : "contains_method",
+        "type" : "contains_method"
+      }
+    }, {
+      "data" : {
+        "id" : "e19",
+        "source" : "testprojectisourprojectname.testproject",
+        "target" : "testprojectisourprojectname.testproject.Main",
+        "label" : "contains_class",
+        "type" : "contains_class"
+      }
+    }, {
+      "data" : {
+        "id" : "e20",
+        "source" : "testprojectisourprojectname.testproject.Printable",
+        "target" : "testprojectisourprojectname.testproject.Printable#print()",
+        "label" : "contains_method",
+        "type" : "contains_method"
+      }
+    }, {
+      "data" : {
+        "id" : "e21",
+        "source" : "testprojectisourprojectname.testproject",
+        "target" : "testprojectisourprojectname.testproject.Printable",
+        "label" : "contains_class",
+        "type" : "contains_class"
+      }
+    }, {
+      "data" : {
+        "id" : "e22",
+        "source" : "testprojectisourprojectname.testproject.Repository#save(User)",
+        "target" : "testprojectisourprojectname.testproject.Repository#save(User):user",
+        "label" : "has_parameter",
+        "type" : "has_parameter"
+      }
+    }, {
+      "data" : {
+        "id" : "e23",
+        "source" : "testprojectisourprojectname.testproject.Repository",
+        "target" : "testprojectisourprojectname.testproject.Repository#save(User)",
+        "label" : "contains_method",
+        "type" : "contains_method"
+      }
+    }, {
+      "data" : {
+        "id" : "e24",
+        "source" : "testprojectisourprojectname.testproject",
+        "target" : "testprojectisourprojectname.testproject.Repository",
+        "label" : "contains_class",
+        "type" : "contains_class"
+      }
+    }, {
+      "data" : {
+        "id" : "e25",
+        "source" : "testprojectisourprojectname.testproject.Service",
+        "target" : "testprojectisourprojectname.testproject.Service#repository",
+        "label" : "has_field",
+        "type" : "has_field"
+      }
+    }, {
+      "data" : {
+        "id" : "e26",
+        "source" : "testprojectisourprojectname.testproject",
+        "target" : "testprojectisourprojectname.testproject.Service",
+        "label" : "contains_class",
+        "type" : "contains_class"
+      }
+    }, {
+      "data" : {
+        "id" : "e27",
+        "source" : "testprojectisourprojectname.testproject.User",
+        "target" : "testprojectisourprojectname.testproject.User#name",
+        "label" : "has_field",
+        "type" : "has_field"
+      }
+    }, {
+      "data" : {
+        "id" : "e28",
+        "source" : "testprojectisourprojectname.testproject.User",
+        "target" : "testprojectisourprojectname.testproject.User#age",
+        "label" : "has_field",
+        "type" : "has_field"
+      }
+    }, {
+      "data" : {
+        "id" : "e29",
+        "source" : "testprojectisourprojectname.testproject.User",
+        "target" : "testprojectisourprojectname.testproject.User#getName()",
+        "label" : "contains_method",
+        "type" : "contains_method"
+      }
+    }, {
+      "data" : {
+        "id" : "e30",
+        "source" : "testprojectisourprojectname.testproject",
+        "target" : "testprojectisourprojectname.testproject.User",
+        "label" : "contains_class",
+        "type" : "contains_class"
+      }
+    }, {
+      "data" : {
+        "id" : "e31",
+        "source" : "testprojectisourprojectname.testproject.UserRepository#save(User)",
+        "target" : "testprojectisourprojectname.testproject.UserRepository#save(User):user",
+        "label" : "has_parameter",
+        "type" : "has_parameter"
+      }
+    }, {
+      "data" : {
+        "id" : "e32",
+        "source" : "testprojectisourprojectname.testproject.UserRepository",
+        "target" : "testprojectisourprojectname.testproject.UserRepository#save(User)",
+        "label" : "contains_method",
+        "type" : "contains_method"
+      }
+    }, {
+      "data" : {
+        "id" : "e33",
+        "source" : "testprojectisourprojectname.testproject",
+        "target" : "testprojectisourprojectname.testproject.UserRepository",
+        "label" : "contains_class",
+        "type" : "contains_class"
+      }
+    }, {
+      "data" : {
+        "id" : "e34",
+        "source" : "testprojectisourprojectname.testproject.UserService",
+        "target" : "testprojectisourprojectname.testproject.UserService#userRepository",
+        "label" : "has_field",
+        "type" : "has_field"
+      }
+    }, {
+      "data" : {
+        "id" : "e35",
+        "source" : "testprojectisourprojectname.testproject.UserService",
+        "target" : "testprojectisourprojectname.testproject.UserService#users",
+        "label" : "has_field",
+        "type" : "has_field"
+      }
+    }, {
+      "data" : {
+        "id" : "e36",
+        "source" : "testprojectisourprojectname.testproject.UserService#register(String,int)",
+        "target" : "testprojectisourprojectname.testproject.UserService#register(String,int):name",
+        "label" : "has_parameter",
+        "type" : "has_parameter"
+      }
+    }, {
+      "data" : {
+        "id" : "e37",
+        "source" : "testprojectisourprojectname.testproject.UserService#register(String,int)",
+        "target" : "testprojectisourprojectname.testproject.UserService#register(String,int):age",
+        "label" : "has_parameter",
+        "type" : "has_parameter"
+      }
+    }, {
+      "data" : {
+        "id" : "e38",
+        "source" : "testprojectisourprojectname.testproject.UserService#register(String,int)",
+        "target" : "testprojectisourprojectname.testproject.UserService#register(String,int)$user",
+        "label" : "has_field",
+        "type" : "has_field"
+      }
+    }, {
+      "data" : {
+        "id" : "e39",
+        "source" : "testprojectisourprojectname.testproject.UserService",
+        "target" : "testprojectisourprojectname.testproject.UserService#register(String,int)",
+        "label" : "contains_method",
+        "type" : "contains_method"
+      }
+    }, {
+      "data" : {
+        "id" : "e40",
+        "source" : "testprojectisourprojectname.testproject.UserService#login(String)",
+        "target" : "testprojectisourprojectname.testproject.UserService#login(String):username",
+        "label" : "has_parameter",
+        "type" : "has_parameter"
+      }
+    }, {
+      "data" : {
+        "id" : "e41",
+        "source" : "testprojectisourprojectname.testproject.UserService#login(String)",
+        "target" : "testprojectisourprojectname.testproject.UserService#login(String)$user",
+        "label" : "has_field",
+        "type" : "has_field"
+      }
+    }, {
+      "data" : {
+        "id" : "e42",
+        "source" : "testprojectisourprojectname.testproject.UserService",
+        "target" : "testprojectisourprojectname.testproject.UserService#login(String)",
+        "label" : "contains_method",
+        "type" : "contains_method"
+      }
+    }, {
+      "data" : {
+        "id" : "e43",
+        "source" : "testprojectisourprojectname.testproject.UserService#validate(String)",
+        "target" : "testprojectisourprojectname.testproject.UserService#validate(String):username",
+        "label" : "has_parameter",
+        "type" : "has_parameter"
+      }
+    }, {
+      "data" : {
+        "id" : "e44",
+        "source" : "testprojectisourprojectname.testproject.UserService#validate(String)",
+        "target" : "testprojectisourprojectname.testproject.UserService#validate(String)$user",
+        "label" : "has_field",
+        "type" : "has_field"
+      }
+    }, {
+      "data" : {
+        "id" : "e45",
+        "source" : "testprojectisourprojectname.testproject.UserService",
+        "target" : "testprojectisourprojectname.testproject.UserService#validate(String)",
+        "label" : "contains_method",
+        "type" : "contains_method"
+      }
+    }, {
+      "data" : {
+        "id" : "e46",
+        "source" : "testprojectisourprojectname.testproject",
+        "target" : "testprojectisourprojectname.testproject.UserService",
+        "label" : "contains_class",
+        "type" : "contains_class"
+      }
+    }, {
+      "data" : {
+        "id" : "e47",
+        "source" : "testprojectisourprojectname",
+        "target" : "testprojectisourprojectname.testproject",
+        "label" : "contains_package",
+        "type" : "contains_package"
+      }
+    }, {
+      "data" : {
+        "id" : "e48",
+        "source" : "testprojectisourprojectname.testproject.inner.InnerExample.Nested",
+        "target" : "testprojectisourprojectname.testproject.inner.InnerExample",
+        "label" : "NESTED_IN",
+        "type" : "NESTED_IN"
+      }
+    }, {
+      "data" : {
+        "id" : "e49",
+        "source" : "testprojectisourprojectname.testproject.inner.InnerExample.Nested#hello()",
+        "target" : "System.out.println()",
+        "label" : "CALLS",
+        "type" : "CALLS"
+      }
+    }, {
+      "data" : {
+        "id" : "e50",
+        "source" : "testprojectisourprojectname.testproject.Admin",
+        "target" : "testprojectisourprojectname.testproject.User",
+        "label" : "EXTENDS",
+        "type" : "EXTENDS"
+      }
+    }, {
+      "data" : {
+        "id" : "e51",
+        "source" : "testprojectisourprojectname.testproject.Dog",
+        "target" : "testprojectisourprojectname.testproject.Animal",
+        "label" : "EXTENDS",
+        "type" : "EXTENDS"
+      }
+    }, {
+      "data" : {
+        "id" : "e52",
+        "source" : "testprojectisourprojectname.testproject.Dog",
+        "target" : "testprojectisourprojectname.testproject.Printable",
+        "label" : "IMPLEMENTS",
+        "type" : "IMPLEMENTS"
+      }
+    }, {
+      "data" : {
+        "id" : "e53",
+        "source" : "testprojectisourprojectname.testproject.Dog#speak()",
+        "target" : "testprojectisourprojectname.testproject.Logger#log(String)",
+        "label" : "CALLS",
+        "type" : "CALLS"
+      }
+    }, {
+      "data" : {
+        "id" : "e54",
+        "source" : "testprojectisourprojectname.testproject.Dog#print()",
+        "target" : "System.out.println()",
+        "label" : "CALLS",
+        "type" : "CALLS"
+      }
+    }, {
+      "data" : {
+        "id" : "e55",
+        "source" : "testprojectisourprojectname.testproject.Logger#log(String)",
+        "target" : "System.out.println()",
+        "label" : "CALLS",
+        "type" : "CALLS"
+      }
+    }, {
+      "data" : {
+        "id" : "e56",
+        "source" : "testprojectisourprojectname.testproject.Main#main(String[])",
+        "target" : "UserService#register()",
+        "label" : "CALLS",
+        "type" : "CALLS"
+      }
+    }, {
+      "data" : {
+        "id" : "e57",
+        "source" : "testprojectisourprojectname.testproject.Main#main(String[])",
+        "target" : "UserService#login()",
+        "label" : "CALLS",
+        "type" : "CALLS"
+      }
+    }, {
+      "data" : {
+        "id" : "e58",
+        "source" : "testprojectisourprojectname.testproject.Main#main(String[])",
+        "target" : "testprojectisourprojectname.testproject.Logger#log(String)",
+        "label" : "CALLS",
+        "type" : "CALLS"
+      }
+    }, {
+      "data" : {
+        "id" : "e59",
+        "source" : "testprojectisourprojectname.testproject.UserRepository",
+        "target" : "testprojectisourprojectname.testproject.Repository",
+        "label" : "IMPLEMENTS",
+        "type" : "IMPLEMENTS"
+      }
+    }, {
+      "data" : {
+        "id" : "e60",
+        "source" : "testprojectisourprojectname.testproject.UserRepository#save(User)",
+        "target" : "testprojectisourprojectname.testproject.Logger#log(String)",
+        "label" : "CALLS",
+        "type" : "CALLS"
+      }
+    }, {
+      "data" : {
+        "id" : "e61",
+        "source" : "testprojectisourprojectname.testproject.UserService",
+        "target" : "testprojectisourprojectname.testproject.Service",
+        "label" : "EXTENDS",
+        "type" : "EXTENDS"
+      }
+    }, {
+      "data" : {
+        "id" : "e62",
+        "source" : "testprojectisourprojectname.testproject.UserService#register(String,int)",
+        "target" : "List<User>#add()",
+        "label" : "CALLS",
+        "type" : "CALLS"
+      }
+    }, {
+      "data" : {
+        "id" : "e63",
+        "source" : "testprojectisourprojectname.testproject.UserService#register(String,int)",
+        "target" : "UserRepository#save()",
+        "label" : "CALLS",
+        "type" : "CALLS"
+      }
+    }, {
+      "data" : {
+        "id" : "e64",
+        "source" : "testprojectisourprojectname.testproject.UserService#register(String,int)",
+        "target" : "testprojectisourprojectname.testproject.Logger#log(String)",
+        "label" : "CALLS",
+        "type" : "CALLS"
+      }
+    }, {
+      "data" : {
+        "id" : "e65",
+        "source" : "testprojectisourprojectname.testproject.UserService#login(String)",
+        "target" : "testprojectisourprojectname.testproject.UserService#validate(String)",
+        "label" : "CALLS",
+        "type" : "CALLS"
+      }
+    }, {
+      "data" : {
+        "id" : "e66",
+        "source" : "testprojectisourprojectname.testproject.UserService#login(String)",
+        "target" : "testprojectisourprojectname.testproject.Logger#log(String)",
+        "label" : "CALLS",
+        "type" : "CALLS"
+      }
+    }, {
+      "data" : {
+        "id" : "e67",
+        "source" : "testprojectisourprojectname.testproject.UserService#validate(String)",
+        "target" : "System.out.println()",
+        "label" : "CALLS",
+        "type" : "CALLS"
+      }
+    } ]
+  }
+}

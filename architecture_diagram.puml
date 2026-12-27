@@ -1,0 +1,98 @@
+@startuml
+
+skinparam classAttributeIconSize 0
+skinparam style strictuml
+skinparam packageStyle rectangle
+
+package inner {
+
+  class InnerExample {
+    -value
+
+  }
+
+  class Nested {
+    +hello()
+  }
+
+}
+
+package testproject {
+
+  class Admin {
+  }
+
+  class Animal {
+    #name
+
+    +{abstract} speak()
+  }
+
+  enum Color {
+  }
+
+  class Dog {
+    +speak()
+    +print()
+  }
+
+  class Logger {
+    +{static} log(String)
+  }
+
+  class Main {
+    +{static} main(String[])
+  }
+
+  interface Printable {
+    print()
+  }
+
+  interface Repository {
+    save(User)
+  }
+
+  class Service {
+    #repository
+
+  }
+
+  class User {
+    -name
+    -age
+
+    +getName()
+  }
+
+  class UserRepository {
+    +save(User)
+  }
+
+  class UserService {
+    -userRepository
+    -users
+
+    +register(String, int)
+    +login(String)
+    -validate(String)
+  }
+
+}
+
+
+' === Inheritance ===
+Admin --|> User
+Dog --|> Animal
+UserService --|> Service
+
+' === Interface implementation ===
+Dog ..|> Printable
+UserRepository ..|> Repository
+
+' === Method calls (class level) ===
+Dog ..> Logger : log(String)
+Main ..> Logger : log(String)
+UserRepository ..> Logger : log(String)
+UserService ..> Logger : log(String)
+
+@enduml

@@ -1,0 +1,77 @@
+@startuml
+interface testproject.Printable {
+~ void print()
+}
+
+class testproject.Logger {
++ {static} void log(String)
+}
+
+class testproject.UserService {
+- UserRepository userRepository
+- List<User> users
++ void register(String,int)
++ void login(String)
+- void validate(String)
+}
+
+
+class testproject.User {
+- String name
+- int age
++ String getName()
+}
+
+
+abstract class testproject.Service {
+# Repository repository
+}
+
+class testproject.UserRepository {
++ void save(User)
+}
+
+class testproject.Dog {
++ void speak()
++ void print()
+}
+
+interface testproject.Repository {
+~ void save(User)
+}
+
+class testproject.inner.InnerExample {
+- int value
+}
+
+class testproject.inner.InnerExample$Nested {
++ void hello()
+}
+
+class testproject.Main {
++ {static} void main(String[])
+}
+
+class testproject.Admin {
+}
+abstract class testproject.Animal {
+# String name
++ {abstract}void speak()
+}
+
+
+enum testproject.Color {
++  RED
++  GREEN
++  BLUE
+}
+
+
+
+testproject.Service <|-- testproject.UserService
+testproject.Repository <|.. testproject.UserRepository
+testproject.Printable <|.. testproject.Dog
+testproject.Animal <|-- testproject.Dog
+testproject.inner.InnerExample +.. testproject.inner.InnerExample$Nested
+testproject.User <|-- testproject.Admin
+@enduml
